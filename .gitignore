@@ -1,0 +1,47 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+*.db
+
+# ===== Virtual Environment =====
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+
+# ===== Environment Variables =====
+.env
+.env.local
+.env.*
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ===== OS Generated =====
+.DS_Store
+Thumbs.db
+
+# ===== Build / Packaging =====
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===== FastAPI / Uvicorn =====
+*.pid
+*.db-journal
+*.sqlite
+
+# ===== Logs =====
+logs/
+*.log
+
+.env
